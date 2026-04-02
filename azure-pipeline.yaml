@@ -1,0 +1,10 @@
+trigger:
+- main #runs pipeline when code is pushed to main branch
+
+pool: 
+  vmImage: 'ubuntu-latest' #use ms-hosted agent
+
+steps:
+  - script: echo "Hello, Azure Devops pipeline is working!"
+    displayName: 'Run a simple script'
+    
